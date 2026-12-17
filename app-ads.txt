@@ -1,0 +1,2 @@
+# app-ads.txt for Ascension by Cytofront Studio
+google.com, pub-5948368191789346, DIRECT, f08c47fec0942fa0
